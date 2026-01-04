@@ -1,7 +1,7 @@
 # Quiz-Ghibli
 Interactive site that work as a Quiz Game with Ghibli questions
 
-##🌱✨ Quiz Ghibli Project ✨🌱
+## 🌱✨ Quiz Ghibli Project ✨🌱
 
 This repository is the result of a group project completed during my 4th week of training as a full-stack web developer. As a team, we had to choose a theme for an interactive quiz, and since all three of us are big fans of Studio Ghibli, the decision was an easy (and very joyful) one.
 
