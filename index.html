@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js"></script>
+    <title>Quiz Ghibli</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+	<!-- Section pour la page d'accueil -->
+	<div id="home">
+  		<div id="home-content">
+    	<h1>Monte à bord du Chat-bus, <br>l'aventure Ghibli commence ! 🚌😸</h1>
+    	<button id="start-button">Commencer le quiz ✨</button>
+  		</div>
+	</div>
+    
+	<!-- Section pour le bloc du quiz -->
+	<div id="quiz-container" style="display: none;">
+		<!-- Section pour le timer -->
+		<div id="timer"></div>
+		<!-- Section pour la question -->
+		<div class="question"></div>
+		<!-- Section pour les options -->
+		<div class="options"></div>
+		<!-- Div pour la progress bar -->
+		<div id="myProgress">
+			<div id="myBar">
+			<img src="./Projet-quiz-test-confettis/images/totoro2.png" id="totoro-icon" alt="Totoro qui avance" />
+			</div>
+		</div>
+		<!-- Section pour le bouton "suivant" pour passer à la prochaine question -->
+		<div class="button-container">
+			<button id="next-button">Suivant</button>
+			<button id="replay-button" style="display: none;">Rejouer</button> 
+		</div>
+	</div>
+		<!-- Section pour le copyright -->
+	<div class="copyright">Source : Studio Ghibli</div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
